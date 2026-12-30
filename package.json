@@ -1,0 +1,15 @@
+{
+  "name": "middle-c-website",
+  "version": "1.0.0",
+  "description": "",
+  "author": "Samantha Tesla <samantha@middle-c.com>",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20"
+  }
+}

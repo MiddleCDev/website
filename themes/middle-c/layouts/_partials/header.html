@@ -1,0 +1,10 @@
+<div class="flex items-center">
+  {{ with resources.Get .Site.Params.Logo }}
+  <img
+    class="-ml-5 max-h-20"
+    src="{{ .RelPermalink }}"
+    alt="{{ site.Title }} logo">
+  {{ end }}
+  <h1 class="text-xl">{{ site.Title }}</h1>
+</div>
+{{ partial "menu.html" (dict "menuID" "main" "page" .) }}
